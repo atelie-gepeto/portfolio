@@ -1,0 +1,440 @@
+{
+  "_leia": "Lista dos casos do site, na ordem em que aparecem. Acrescentar ou tirar um projeto = acrescentar ou tirar uma entrada; para tirar só por um tempo, 'ativo': false (a entrada fica, o site a ignora). 'url' é o trabalho no ar: a miniatura mostra o projeto ao vivo, então quando o projeto muda, o site mostra a versão nova. 'url' vazia = card 'em breve'. 'numero' só com dado real (ou null). 'capturas' são a reserva estática (img/). 'casoJson': true faz o site ler um caso.json na raiz do projeto, se existir, e sobrepor frase, numero e feito. Ver NOTA.md.",
+  "casos": [
+    {
+      "id": "tamandua",
+      "ativo": true,
+      "nome": "Tamanduá Contabilidade",
+      "url": "https://tamanduacontabilidade.com.br/",
+      "selo": "Cliente",
+      "area": "Captação para cultura e impacto",
+      "periodo": "nov.–dez. 2026",
+      "frase": "Um escritório que capta verba de edital para projetos de impacto precisava de clientes, e o Google quase não lia o site.",
+      "numero": {
+        "valor": "650",
+        "rotulo": "caracteres de texto, mais ou menos: era o que o Google lia do site antigo, sem JavaScript."
+      },
+      "feito": [
+        "Diagnóstico do site e da campanha de anúncios.",
+        "Anúncio pausado; a aposta passou a ser a busca orgânica.",
+        "Site novo no domínio próprio, no ar desde 24/11/2026.",
+        "Guias de prazos e de prestação de contas da Rouanet, da PNAB e da Lei Paulo Gustavo, revisados por especialista."
+      ],
+      "porque": "Os cliques do anúncio vinham de perguntas como “como se inscrever na Lei Rouanet”. Um guia responde a essa pergunta e deixa o escritório à vista de quem pergunta.",
+      "nota": "",
+      "linkRotulo": "Ver o site no ar",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#2d4a3e",
+        "tinta": "#f2f0e9",
+        "acento": "#c5b495"
+      },
+      "fonte": {
+        "familia": "Cormorant Garamond",
+        "google": "Cormorant+Garamond:wght@500",
+        "peso": 500,
+        "caixa": "none",
+        "escala": 1.12
+      },
+      "capturas": [
+        {
+          "img": "img/tamandua-celular.webp",
+          "forma": "alta",
+          "legenda": "O site no celular",
+          "alt": "Home do site da Tamanduá vista a 375 pixels."
+        },
+        {
+          "img": "img/tamandua-guias.webp",
+          "forma": "larga",
+          "legenda": "Página de guias de prestação de contas e prazos",
+          "alt": "Página de guias do site da Tamanduá."
+        }
+      ],
+      "capa": "img/tamandua-capa.webp"
+    },
+    {
+      "id": "ppl",
+      "ativo": true,
+      "nome": "Pedagogia para Liberdade",
+      "url": "https://atelie-gepeto.github.io/portfolio-ppl/",
+      "selo": "Proposta",
+      "area": "Educação",
+      "periodo": "nov.–dez. 2026",
+      "frase": "Uma proposta de comunicação para quem forma educadores: marca, plano, peças, redes e vídeo.",
+      "numero": null,
+      "feito": [
+        "Pesquisa e diagnóstico da comunicação, a partir do material público.",
+        "Logo, paleta e templates para as redes.",
+        "Uma estratégia leve e um vídeo curto."
+      ],
+      "porque": "",
+      "nota": "Proposta feita a partir do material público da organização. Não é material oficial dela.",
+      "linkRotulo": "Ver a proposta no ar",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#2a47c9",
+        "tinta": "#ffffff",
+        "acento": "#f5c518"
+      },
+      "fonte": {
+        "familia": "Barlow Condensed",
+        "google": "Barlow+Condensed:wght@800",
+        "peso": 800,
+        "caixa": "uppercase",
+        "escala": 1.08
+      },
+      "capturas": [],
+      "capa": "img/ppl-capa.webp"
+    },
+    {
+      "id": "fitopampa",
+      "ativo": true,
+      "nome": "FitoPampa",
+      "url": "https://atelie-gepeto.github.io/portfolio-fitopampa/",
+      "selo": "Proposta",
+      "area": "Ciência e meio ambiente",
+      "periodo": "nov. 2026",
+      "frase": "Um projeto de pesquisa sobre plantas do Pampa como bioinsumo ganhou uma identidade e as peças para se apresentar.",
+      "numero": null,
+      "feito": [
+        "Identidade visual e templates.",
+        "Três Reels em vídeo.",
+        "Cartilha, peças e o mockup do site."
+      ],
+      "porque": "",
+      "nota": "Proposta feita a partir do material público do projeto. Não é material oficial dele.",
+      "linkRotulo": "Ver o portfólio de marca no ar",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#f5f1e7",
+        "tinta": "#173c2c",
+        "acento": "#a33e20"
+      },
+      "fonte": {
+        "familia": "Fraunces",
+        "google": "Fraunces:wght@600;700",
+        "peso": 600,
+        "caixa": "none",
+        "escala": 1
+      },
+      "capturas": [],
+      "capa": "img/fitopampa-capa.webp"
+    },
+    {
+      "id": "alianca",
+      "ativo": true,
+      "nome": "Aliança pela Alimentação",
+      "url": "https://atelie-gepeto.github.io/portfolio-alianca/",
+      "selo": "Proposta",
+      "area": "Saúde e alimentação",
+      "periodo": "dez. 2026",
+      "frase": "Como seria a Tenda da Publicidade de Alimentos: a ideia, as peças, as redes e o método.",
+      "numero": null,
+      "feito": [
+        "Leitura do termo de referência, dos vídeos, do site e do Instagram, e comparação com as cinco tendas anteriores.",
+        "Pesquisa de métodos de educação e mobilização, com cada número conferido na fonte.",
+        "Identidade, painéis, cartas, guia e peças de redes."
+      ],
+      "porque": "",
+      "nota": "Estudo feito para a Aliança pela Alimentação Adequada e Saudável. Não é material oficial da Aliança.",
+      "linkRotulo": "Ver o estudo no ar",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#fadc26",
+        "tinta": "#1d1d1d",
+        "acento": "#b5115f"
+      },
+      "fonte": {
+        "familia": "Anton",
+        "google": "Anton",
+        "peso": 400,
+        "caixa": "uppercase",
+        "escala": 1
+      },
+      "capturas": [],
+      "capa": "img/alianca-capa.webp"
+    },
+    {
+      "id": "skatecuida",
+      "ativo": true,
+      "nome": "Instituto Skate Cuida",
+      "url": "https://skatecuida-site.pages.dev/",
+      "selo": "Cliente",
+      "area": "Esporte e educação",
+      "periodo": "nov.–dez. 2026",
+      "frase": "O site do instituto chegava vazio para quem não rodava JavaScript, e parte do conteúdo vivia só no Notion.",
+      "numero": {
+        "valor": "12",
+        "rotulo": "lacunas entre o Notion do instituto e o site, mapeadas antes da migração."
+      },
+      "feito": [
+        "Site migrado para código próprio, em português e inglês.",
+        "O que faltava no site trazido do Notion.",
+        "Fotos trocadas, sem rosto de criança reconhecível."
+      ],
+      "porque": "",
+      "nota": "Site em teste, ainda sem o domínio do instituto.",
+      "linkRotulo": "Ver o site em teste",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#221f1f",
+        "tinta": "#f1f2f2",
+        "acento": "#fbe705"
+      },
+      "fonte": {
+        "familia": "Poppins",
+        "google": "Poppins:wght@800",
+        "peso": 800,
+        "caixa": "uppercase",
+        "escala": 0.92
+      },
+      "capturas": [
+        {
+          "img": "img/skatecuida-celular.webp",
+          "forma": "alta",
+          "legenda": "A primeira tela no celular",
+          "alt": "Primeira tela do site do Instituto Skate Cuida vista a 375 pixels."
+        },
+        {
+          "img": "img/skatecuida-imprensa.webp",
+          "forma": "larga",
+          "legenda": "A seção de imprensa",
+          "alt": "Seção 'Na mídia' do site, com a matéria em destaque e a lista de matérias."
+        }
+      ],
+      "capa": "img/skatecuida-capa.webp"
+    },
+    {
+      "id": "akatu",
+      "ativo": true,
+      "nome": "Instituto Akatu",
+      "url": "",
+      "selo": "Estudo independente",
+      "area": "Educação e consumo consciente",
+      "periodo": "",
+      "frase": "",
+      "numero": null,
+      "feito": [],
+      "cores": null,
+      "fonte": null
+    },
+    {
+      "id": "amar",
+      "ativo": true,
+      "nome": "Projeto A.MAR",
+      "url": "https://atelie-gepeto.github.io/estudo-amar/",
+      "selo": "Estudo independente",
+      "area": "Pesca artesanal",
+      "periodo": "dez. 2026",
+      "frase": "Pesca artesanal em Ilhabela: quem já conhece a marca a encontra. Quem quer conferir a loja antes de comprar ainda não acha onde.",
+      "numero": null,
+      "feito": [
+        "Leitura do site, da loja, das redes, da imprensa, da busca e das respostas de IA.",
+        "Comparação com quem disputa o mesmo cliente e casos de inspiração.",
+        "Plano de 90 dias, página, 7 cartões e um vídeo."
+      ],
+      "porque": "",
+      "nota": "Estudo independente, feito só com fontes públicas. Nada foi enviado à organização.",
+      "linkRotulo": "Ver o estudo no ar",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#1e2e68",
+        "tinta": "#ffffff",
+        "acento": "#9fb4ff"
+      },
+      "fonte": {
+        "familia": "Roboto",
+        "google": "Roboto:wght@600",
+        "peso": 600,
+        "caixa": "uppercase",
+        "escala": 0.95
+      },
+      "capturas": [],
+      "capa": "img/amar-capa.webp"
+    },
+    {
+      "id": "sosma",
+      "ativo": true,
+      "nome": "SOS Mata Atlântica",
+      "url": "https://atelie-gepeto.github.io/estudo-sosma/",
+      "selo": "Estudo independente",
+      "area": "Meio ambiente",
+      "periodo": "dez. 2026",
+      "frase": "A fundação é a referência da Mata Atlântica, mas quase não pede doação nas redes, e vários dos caminhos que oferece não levam à doação.",
+      "numero": {
+        "valor": "9",
+        "rotulo": "campos de cadastro antes de pagar a doação no cartão, no celular."
+      },
+      "feito": [
+        "Leitura do site, das redes, da imprensa, da busca e das respostas de IA.",
+        "Comparação com outras organizações e casos de inspiração.",
+        "Plano de 90 dias, página, 9 cartões e um vídeo."
+      ],
+      "porque": "",
+      "nota": "Estudo independente, feito só com fontes públicas. Nada foi enviado à fundação.",
+      "linkRotulo": "Ver o estudo no ar",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#e8e8e8",
+        "tinta": "#163636",
+        "acento": "#3aa9a9"
+      },
+      "fonte": {
+        "familia": "Poppins",
+        "google": "Poppins:wght@700;800",
+        "peso": 700,
+        "caixa": "none",
+        "escala": 0.95
+      },
+      "capturas": [
+        {
+          "img": "img/sos-cartao-1.webp",
+          "forma": "alta",
+          "legenda": "Cartão 1 de 9",
+          "alt": "Primeiro cartão do estudo: “A referência da Mata Atlântica quase não pede apoio.”"
+        },
+        {
+          "img": "img/sos-celular.webp",
+          "forma": "alta",
+          "legenda": "A página no celular",
+          "alt": "Página do estudo vista a 375 pixels."
+        }
+      ],
+      "capa": "img/sosma-capa.webp"
+    },
+    {
+      "id": "sospantanal",
+      "ativo": true,
+      "nome": "SOS Pantanal",
+      "url": "https://atelie-gepeto.github.io/estudo-sos-pantanal/",
+      "selo": "Estudo independente",
+      "area": "Meio ambiente",
+      "periodo": "dez. 2026",
+      "frase": "É a primeira indicação da IA do Google e do ChatGPT a quem quer doar para o Pantanal, mas a presença depende do Instagram, que publica menos e recebe menos resposta do que há um ano.",
+      "numero": {
+        "valor": "4",
+        "rotulo": "totais diferentes de brigadas contra o fogo nas páginas da própria organização, no mesmo dia: 24, 27, 29 e 32."
+      },
+      "feito": [
+        "Leitura do site, das redes, da imprensa, da busca e das respostas de IA.",
+        "Comparação com outras organizações e casos de inspiração.",
+        "Plano de 90 dias, página, 7 cartões e um vídeo."
+      ],
+      "porque": "",
+      "nota": "Estudo independente, feito só com fontes públicas. Nada foi enviado à organização.",
+      "linkRotulo": "Ver o estudo no ar",
+      "tela": "larga",
+      "cores": { "fundo": "#18574b", "tinta": "#ffffff", "acento": "#fcbc00" },
+      "fonte": { "familia": "Montserrat", "google": "Montserrat:wght@900", "peso": 900, "caixa": "none", "escala": 0.9 },
+      "capturas": [
+        {
+          "img": "img/sospantanal-cartao-1.webp",
+          "forma": "alta",
+          "legenda": "Cartão 1 de 7",
+          "alt": "Primeiro cartão do estudo: “Lembrado, mas a presença depende de um canal só”."
+        },
+        {
+          "img": "img/sospantanal-celular.webp",
+          "forma": "alta",
+          "legenda": "A página no celular",
+          "alt": "Página do estudo vista a 375 pixels."
+        }
+      ],
+      "capa": "img/sospantanal-capa.webp"
+    },
+    {
+      "id": "boadafloresta",
+      "ativo": true,
+      "nome": "Bôa da Floresta",
+      "url": "https://atelie-gepeto.github.io/sala-de-monitoramento/demos/boa-da-floresta/index.html",
+      "selo": "Produto próprio",
+      "area": "Educação ambiental",
+      "periodo": "nov. 2026",
+      "frase": "Um guia de bolso para aproximar as pessoas das plantas e dos cogumelos da Mata Atlântica.",
+      "numero": null,
+      "feito": [
+        "Catálogo de espécies, mapa de onde elas aparecem e identificação por foto.",
+        "Nasceu numa plataforma sem código e foi migrado para código próprio, com testes."
+      ],
+      "porque": "",
+      "nota": "Produto próprio, em teste. A tela ao lado é uma demonstração.",
+      "linkRotulo": "Abrir a demonstração",
+      "tela": "celular",
+      "cores": {
+        "fundo": "#faf6ec",
+        "tinta": "#1f4a36",
+        "acento": "#6b2e8f"
+      },
+      "fonte": {
+        "familia": "Fraunces",
+        "google": "Fraunces:wght@600;700",
+        "peso": 700,
+        "caixa": "none",
+        "escala": 1
+      },
+      "capturas": [
+        {
+          "img": "img/bdf-2.webp",
+          "forma": "alta",
+          "legenda": "Tela do aplicativo",
+          "alt": "Tela do aplicativo Bôa da Floresta."
+        },
+        {
+          "img": "img/bdf-3.webp",
+          "forma": "alta",
+          "legenda": "Tela do aplicativo",
+          "alt": "Outra tela do aplicativo Bôa da Floresta."
+        }
+      ],
+      "capa": "img/bdf-1.webp"
+    },
+    {
+      "id": "bbe",
+      "ativo": true,
+      "nome": "Brazil Birding Experts",
+      "url": "https://atelie-gepeto.github.io/portfolio-bbe/",
+      "selo": "Proposta",
+      "area": "Turismo de natureza",
+      "periodo": "nov. 2026",
+      "frase": "Comunicação para turismo de observação de aves, em inglês e português, feita a partir do que a marca já publica.",
+      "numero": null,
+      "feito": [
+        "Estudo da marca.",
+        "Newsletter, calendário, carrossel e artigo.",
+        "Um Reel de 54 segundos."
+      ],
+      "porque": "",
+      "nota": "Proposta feita a partir do conteúdo público da organização. Não é material oficial dela.",
+      "linkRotulo": "Ver o portfólio no ar",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#f5f2e5",
+        "tinta": "#1a3a4a",
+        "acento": "#006d74"
+      },
+      "fonte": {
+        "familia": "Lora",
+        "google": "Lora:wght@500",
+        "peso": 500,
+        "caixa": "none",
+        "escala": 1
+      },
+      "capturas": [],
+      "capa": "img/bbe-capa.webp"
+    },
+    {
+      "id": "chao",
+      "ativo": true,
+      "nome": "Instituto Chão",
+      "url": "",
+      "selo": "Estudo independente",
+      "area": "Agroecologia e alimentação",
+      "periodo": "",
+      "frase": "",
+      "numero": null,
+      "feito": [],
+      "cores": null,
+      "fonte": null
+    }
+  ]
+}

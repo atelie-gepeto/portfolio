@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>André Dib de Seixas · casos</title>
+<meta name="description" content="Estratégia de negócio, marketing e marca. Casos recentes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="fontes-base" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<canvas id="onda" aria-hidden="true"></canvas>
+
+<div id="inicio" class="vista">
+  <header class="topo aparece">
+    <span class="assina">André Dib de Seixas</span>
+    <a class="contato" href="mailto:atelie@gepeto.life">atelie@gepeto.life</a>
+  </header>
+  <section class="abre aparece">
+    <h1>Estratégia de negócio, marketing e marca.</h1>
+    <p class="para">Para negócios sociais, startups com impacto e organizações do terceiro setor.</p>
+    <p>Abaixo, casos recentes: clientes, propostas, estudos independentes e um produto próprio. Cada um abre com um clique, e as telas mostram os projetos como estão no ar hoje.</p>
+  </section>
+  <main id="parede" class="parede" aria-label="Casos"></main>
+  <footer class="pe aparece">
+    <p>Quer conversar sobre um caso seu? <a href="mailto:atelie@gepeto.life">atelie@gepeto.life</a></p>
+    <p class="miudo">Uso inteligência artificial na pesquisa e na produção.</p>
+  </footer>
+</div>
+
+<div id="caso" class="vista" hidden></div>
+
+<div id="janela" class="janela" hidden role="dialog" aria-modal="true" aria-label="Projeto ao vivo">
+  <div class="janela-barra">
+    <span id="janela-nome"></span>
+    <span class="janela-acoes"><a id="janela-aba" href="#" target="_blank" rel="noopener">abrir em nova aba ↗</a><button id="janela-fecha" type="button">fechar ×</button></span>
+  </div>
+  <iframe id="janela-quadro" title="Projeto ao vivo" referrerpolicy="no-referrer"></iframe>
+</div>
+
+<noscript><p style="padding:24px">Esta página precisa de JavaScript para mostrar os casos. Contato: atelie@gepeto.life</p></noscript>
+<script src="js/cor.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
