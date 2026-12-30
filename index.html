@@ -4,45 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#efede6">
 <title>André Dib de Seixas · casos</title>
-<meta name="description" content="Estratégia de negócio, marketing e marca. Casos recentes.">
+<link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link id="fontes-base" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="css/passeio.css">
 </head>
 <body>
-<canvas id="onda" aria-hidden="true"></canvas>
+<a class="pula" href="#casos">Ir para os casos</a>
 
-<div id="inicio" class="vista">
-  <header class="topo aparece">
-    <span class="assina">André Dib de Seixas</span>
-    <a class="contato" href="mailto:atelie@gepeto.life">atelie@gepeto.life</a>
-  </header>
-  <section class="abre aparece">
-    <h1>Estratégia de negócio, marketing e marca.</h1>
-    <p class="para">Para negócios sociais, startups com impacto e organizações do terceiro setor.</p>
-    <p>Abaixo, casos recentes: clientes, propostas, estudos independentes e um produto próprio. Cada um abre com um clique, e as telas mostram os projetos como estão no ar hoje.</p>
-  </section>
-  <main id="parede" class="parede" aria-label="Casos"></main>
-  <footer class="pe aparece">
-    <p>Quer conversar sobre um caso seu? <a href="mailto:atelie@gepeto.life">atelie@gepeto.life</a></p>
-    <p class="miudo">Uso inteligência artificial na pesquisa e na produção.</p>
-  </footer>
-</div>
+<header class="abre" id="inicio">
+  <div class="topo"><span>André Dib de Seixas</span><a href="mailto:atelie@gepeto.life">atelie@gepeto.life</a></div>
+  <h1>Estratégia de negócio, marketing e marca.</h1>
+  <p>Para negócios sociais, startups com impacto e organizações do terceiro setor.</p>
+</header>
 
-<div id="caso" class="vista" hidden></div>
+<!-- os casos vêm de casos.json -->
+<main id="casos"><noscript><p class="sem-js">Os casos precisam de JavaScript para aparecer. Escreva para atelie@gepeto.life.</p></noscript></main>
+<section class="outros" id="outros" aria-labelledby="t-outros" hidden><h2 id="t-outros">Outros projetos</h2><ol></ol></section>
 
-<div id="janela" class="janela" hidden role="dialog" aria-modal="true" aria-label="Projeto ao vivo">
-  <div class="janela-barra">
-    <span id="janela-nome"></span>
-    <span class="janela-acoes"><a id="janela-aba" href="#" target="_blank" rel="noopener">abrir em nova aba ↗</a><button id="janela-fecha" type="button">fechar ×</button></span>
+<footer class="fim" id="contato">
+  <p class="convite">Quer conversar sobre um caso seu?<br><a href="mailto:atelie@gepeto.life">atelie@gepeto.life</a></p>
+  <div class="miudo">
+    <p>Uso inteligência artificial na pesquisa e na produção.</p>
+    <details id="creditos" hidden><summary>Créditos das fotos de espécies</summary><p></p></details>
   </div>
-  <iframe id="janela-quadro" title="Projeto ao vivo" referrerpolicy="no-referrer"></iframe>
-</div>
+</footer>
 
-<noscript><p style="padding:24px">Esta página precisa de JavaScript para mostrar os casos. Contato: atelie@gepeto.life</p></noscript>
+<nav class="lista" aria-label="Casos">
+  <a class="casa" href="#inicio">André Dib de Seixas</a>
+  <span class="agora" aria-hidden="true"></span>
+  <button id="abre-indice" type="button" aria-haspopup="dialog">Todos os casos</button>
+</nav>
+
+<dialog id="indice" aria-labelledby="t-indice">
+  <div class="indice-topo"><h2 id="t-indice">Todos os casos</h2><button type="button" class="fecha">Fechar</button></div>
+  <div class="indice-nomes"></div>
+</dialog>
+
+<dialog id="janela" aria-labelledby="janela-nome">
+  <div class="barra"><strong id="janela-nome"></strong><span><a id="janela-aba" target="_blank" rel="noopener">Nova aba</a><button id="janela-fecha" type="button">Voltar aos casos</button></span></div>
+  <div class="quadro"><p role="status">Abrindo o projeto…</p></div>
+</dialog>
+
 <script src="js/cor.js"></script>
-<script src="js/site.js"></script>
+<script src="js/gestos.js"></script>
+<script src="js/passeio.js"></script>
 </body>
 </html>
