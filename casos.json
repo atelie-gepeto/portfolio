@@ -1,10 +1,9 @@
 {
-  "_leia": "Lista única do site. A ordem daqui é a ordem da página. 'lugar': 'passeio' (caso com tela e gesto) ou 'lista' (nomes grandes depois do passeio). Sem 'url' ou com 'ativo': false, o caso não aparece. Só 'id', 'nome', 'url', 'selo', 'frase', 'feito', 'cores' e 'fonte' são necessários; sem 'gesto', o caso usa o tratamento padrão. 'passeio' ajusta o caso só para o passeio (texto mais curto, cor de fundo, quebra do nome). 'captura': '#secao' fotografa outra parte da página. Depois de acrescentar um caso ou quando um projeto mudar: node capturar.cjs. Ver NOTA.md.",
+  "_leia": "Lista única do site. A ordem daqui é a ordem da página. Sem 'url' ou com 'ativo': false, o caso não aparece. Só 'id', 'nome', 'url', 'selo', 'frase', 'feito', 'cores' e 'fonte' são necessários; sem 'gesto', o caso usa o tratamento padrão. 'passeio' ajusta o caso (texto mais curto, cor de fundo, quebra do nome) e 'passeio.curto': true faz a versão curta, com cerca de metade da rolagem. 'creditos' vai para o rodapé. 'captura': '#secao' fotografa outra parte da página. Depois de acrescentar um caso ou quando um projeto mudar: node capturar.cjs. Ver NOTA.md.",
   "casos": [
     {
       "id": "sosma",
       "ativo": true,
-      "lugar": "passeio",
       "nome": "SOS Mata Atlântica",
       "url": "https://atelie-gepeto.github.io/estudo-sosma/",
       "selo": "Estudo independente",
@@ -62,7 +61,6 @@
     {
       "id": "tamandua",
       "ativo": true,
-      "lugar": "passeio",
       "nome": "Tamanduá Contabilidade",
       "url": "https://tamanduacontabilidade.com.br/",
       "selo": "Cliente",
@@ -112,9 +110,54 @@
       }
     },
     {
+      "id": "ppl",
+      "ativo": true,
+      "nome": "Pedagogia para Liberdade",
+      "url": "https://atelie-gepeto.github.io/portfolio-ppl/",
+      "selo": "Proposta",
+      "area": "Educação",
+      "frase": "Proposta de comunicação para quem forma educadores: marca, plano, peças, redes e vídeo.",
+      "feito": [
+        "Guia da marca e ajuste do logo para tamanhos pequenos.",
+        "Plano de 90 dias, carrossel e calendário de quatro semanas.",
+        "Um vídeo curto."
+      ],
+      "nota": "Proposta feita a partir do material público da organização. Não é material oficial dela.",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#2a47c9",
+        "tinta": "#ffffff",
+        "acento": "#f5c518"
+      },
+      "fonte": {
+        "familia": "Barlow Condensed",
+        "google": "Barlow+Condensed:wght@800",
+        "peso": 800,
+        "caixa": "uppercase",
+        "escala": 1.08
+      },
+      "passeio": {
+        "curto": true,
+        "gesto": "cartazes",
+        "linhas": [
+          "Pedagogia",
+          "para Liberdade"
+        ],
+        "tamanho": {
+          "vw": 14.6,
+          "svh": 26,
+          "cel": 15.6,
+          "linha": 0.92
+        },
+        "resumo": "Guia da marca e ajuste do logo para tamanhos pequenos. Plano de 90 dias, carrossel, calendário e um vídeo curto.",
+        "creditos": "Pedagogia para Liberdade, foto no cartaz verde: Pedagogia para Liberdade"
+      },
+      "captura": "#pecas",
+      "esconder": "a[href=\"#curriculo\"]"
+    },
+    {
       "id": "boadafloresta",
       "ativo": true,
-      "lugar": "passeio",
       "nome": "Bôa da Floresta",
       "url": "https://atelie-gepeto.github.io/sala-de-monitoramento/demos/boa-da-floresta/index.html",
       "selo": "Produto próprio",
@@ -173,9 +216,144 @@
       }
     },
     {
+      "id": "alianca",
+      "ativo": true,
+      "nome": "Aliança pela Alimentação",
+      "url": "https://atelie-gepeto.github.io/portfolio-alianca/",
+      "selo": "Proposta",
+      "area": "Saúde e alimentação",
+      "frase": "Proposta para uma Tenda da Publicidade de Alimentos: a ideia, as peças, as redes e o método.",
+      "feito": [
+        "Leitura do termo de referência, dos vídeos, do site e do Instagram, e comparação com as cinco tendas anteriores.",
+        "Pesquisa de métodos de educação e mobilização, com cada número conferido na fonte.",
+        "Identidade, painéis, cartas, guia e peças de redes."
+      ],
+      "nota": "Estudo de proposta. Não é material oficial da Aliança pela Alimentação Adequada e Saudável.",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#fadc26",
+        "tinta": "#1d1d1d",
+        "acento": "#b5115f"
+      },
+      "fonte": {
+        "familia": "Anton",
+        "google": "Anton",
+        "peso": 400,
+        "caixa": "uppercase",
+        "escala": 1
+      },
+      "passeio": {
+        "curto": true,
+        "gesto": "cartas",
+        "linhas": [
+          "Aliança pela",
+          "Alimentação"
+        ],
+        "tamanho": {
+          "vw": 12.5,
+          "svh": 24,
+          "cel": 15.5,
+          "linha": 1.08
+        },
+        "cores": {
+          "fundo": "#fadc26",
+          "tinta": "#1d1d1d"
+        },
+        "resumo": "Leitura dos vídeos, do site e do Instagram, e comparação com as cinco tendas anteriores. Pesquisa de métodos, com cada número conferido na fonte. Identidade, painéis, cartas, guia e peças de redes."
+      },
+      "captura": "#pecas",
+      "esconder": ".barra"
+    },
+    {
+      "id": "sospantanal",
+      "ativo": true,
+      "nome": "SOS Pantanal",
+      "url": "https://atelie-gepeto.github.io/estudo-sos-pantanal/",
+      "selo": "Estudo independente",
+      "area": "Meio ambiente",
+      "frase": "É a primeira indicação da IA do Google e do ChatGPT a quem quer doar para o Pantanal, mas a presença depende do Instagram, que publica menos e recebe menos resposta do que há um ano.",
+      "numero": {
+        "valor": "4",
+        "rotulo": "totais diferentes de brigadas contra o fogo nas páginas da própria organização, no mesmo dia: 24, 27, 29 e 32."
+      },
+      "feito": [
+        "Leitura do site, das redes, da imprensa, da busca e das respostas de IA.",
+        "Comparação com outras organizações e casos de inspiração.",
+        "Plano de 90 dias, página, 7 cartões e um vídeo."
+      ],
+      "nota": "Estudo independente. Feito só com fontes públicas, sem vínculo com a organização.",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#18574b",
+        "tinta": "#ffffff",
+        "acento": "#fcbc00"
+      },
+      "fonte": {
+        "familia": "Montserrat",
+        "google": "Montserrat:wght@900",
+        "peso": 900,
+        "caixa": "none",
+        "escala": 0.9
+      },
+      "passeio": {
+        "gesto": "placar",
+        "linhas": [
+          "SOS",
+          "Pantanal"
+        ],
+        "frase": "É a primeira indicação da IA do Google e do ChatGPT a quem quer doar para o Pantanal, mas a presença depende do Instagram.",
+        "nota": "Feito só com fontes públicas, sem vínculo com a organização.",
+        "numero": {
+          "valor": "4",
+          "rotulo": "totais de brigadas no ar no mesmo dia. O mais recente é 29."
+        },
+        "resumo": "Leitura dos canais e comparação com outras organizações, numa página com plano de 90 dias. 7 cartões para a equipe e um vídeo."
+      }
+    },
+    {
+      "id": "fitopampa",
+      "ativo": true,
+      "nome": "FitoPampa",
+      "url": "https://atelie-gepeto.github.io/portfolio-fitopampa/",
+      "selo": "Proposta",
+      "area": "Ciência e meio ambiente",
+      "frase": "Proposta de identidade e peças para um projeto de pesquisa sobre plantas do Pampa como bioinsumo.",
+      "feito": [
+        "Identidade visual e templates.",
+        "Três Reels em vídeo.",
+        "Cartilha, peças e o mockup do site."
+      ],
+      "nota": "Proposta feita a partir do material público do projeto. Não é material oficial dele.",
+      "tela": "larga",
+      "cores": {
+        "fundo": "#f5f1e7",
+        "tinta": "#173c2c",
+        "acento": "#a33e20"
+      },
+      "fonte": {
+        "familia": "Fraunces",
+        "google": "Fraunces:wght@600;700",
+        "peso": 600,
+        "caixa": "none",
+        "escala": 1
+      },
+      "captura": "#site",
+      "passeio": {
+        "curto": true,
+        "gesto": "campo",
+        "linhas": [
+          "FitoPampa"
+        ],
+        "cores": {
+          "fundo": "#a33e20",
+          "tinta": "#f5f1e7"
+        },
+        "resumo": "Identidade visual e templates. Três Reels em vídeo. Cartilha, peças e o mockup do site."
+      }
+    },
+    {
       "id": "skatecuida",
       "ativo": true,
-      "lugar": "passeio",
       "nome": "Instituto Skate Cuida",
       "url": "https://skatecuida-site.pages.dev/",
       "selo": "Cliente",
@@ -223,56 +401,50 @@
       }
     },
     {
-      "id": "sospantanal",
+      "id": "bbe",
       "ativo": true,
-      "lugar": "passeio",
-      "nome": "SOS Pantanal",
-      "url": "https://atelie-gepeto.github.io/estudo-sos-pantanal/",
-      "selo": "Estudo independente",
-      "area": "Meio ambiente",
-      "frase": "É a primeira indicação da IA do Google e do ChatGPT a quem quer doar para o Pantanal, mas a presença depende do Instagram, que publica menos e recebe menos resposta do que há um ano.",
-      "numero": {
-        "valor": "4",
-        "rotulo": "totais diferentes de brigadas contra o fogo nas páginas da própria organização, no mesmo dia: 24, 27, 29 e 32."
-      },
+      "nome": "Brazil Birding Experts",
+      "url": "https://atelie-gepeto.github.io/portfolio-bbe/",
+      "selo": "Proposta",
+      "area": "Turismo de natureza",
+      "frase": "Proposta de comunicação para turismo de observação de aves, em inglês e português, a partir do que a marca já publica.",
       "feito": [
-        "Leitura do site, das redes, da imprensa, da busca e das respostas de IA.",
-        "Comparação com outras organizações e casos de inspiração.",
-        "Plano de 90 dias, página, 7 cartões e um vídeo."
+        "Newsletter, calendário, carrossel e artigo.",
+        "Um Reel de 54 segundos."
       ],
-      "nota": "Estudo independente. Feito só com fontes públicas, sem vínculo com a organização.",
+      "nota": "Proposta feita a partir do conteúdo público da organização. Não é material oficial dela.",
       "tela": "larga",
       "cores": {
-        "fundo": "#18574b",
-        "tinta": "#ffffff",
-        "acento": "#fcbc00"
+        "fundo": "#f5f2e5",
+        "tinta": "#1a3a4a",
+        "acento": "#006d74"
       },
       "fonte": {
-        "familia": "Montserrat",
-        "google": "Montserrat:wght@900",
-        "peso": 900,
+        "familia": "Lora",
+        "google": "Lora:wght@500",
+        "peso": 500,
         "caixa": "none",
-        "escala": 0.9
+        "escala": 1
       },
       "passeio": {
-        "gesto": "placar",
+        "curto": true,
+        "gesto": "binoculo",
         "linhas": [
-          "SOS",
-          "Pantanal"
+          "Brazil Birding",
+          "Experts"
         ],
-        "frase": "É a primeira indicação da IA do Google e do ChatGPT a quem quer doar para o Pantanal, mas a presença depende do Instagram.",
-        "nota": "Feito só com fontes públicas, sem vínculo com a organização.",
-        "numero": {
-          "valor": "4",
-          "rotulo": "totais de brigadas no ar no mesmo dia. O mais recente é 29."
+        "cores": {
+          "fundo": "#006d74",
+          "tinta": "#f5f2e5"
         },
-        "resumo": "Leitura dos canais e comparação com outras organizações, numa página com plano de 90 dias. 7 cartões para a equipe e um vídeo."
-      }
+        "resumo": "Newsletter, calendário, carrossel e artigo. Um Reel de 54 segundos.",
+        "creditos": "Brazil Birding Experts, aves: Brazil Birding Experts (brazilbirdingexperts.com; o site não informa o autor)"
+      },
+      "captura": "#long-article"
     },
     {
       "id": "amar",
       "ativo": true,
-      "lugar": "passeio",
       "nome": "Projeto A.MAR",
       "url": "https://atelie-gepeto.github.io/estudo-amar/",
       "selo": "Estudo independente",
@@ -317,126 +489,8 @@
       }
     },
     {
-      "id": "ppl",
-      "ativo": true,
-      "lugar": "lista",
-      "nome": "Pedagogia para Liberdade",
-      "url": "https://atelie-gepeto.github.io/portfolio-ppl/",
-      "selo": "Proposta",
-      "area": "Educação",
-      "frase": "Proposta de comunicação para quem forma educadores: marca, plano, peças, redes e vídeo.",
-      "feito": [
-        "Pesquisa e diagnóstico da comunicação, a partir do material público.",
-        "Logo, paleta e templates para as redes.",
-        "Uma estratégia leve e um vídeo curto."
-      ],
-      "nota": "Proposta feita a partir do material público da organização. Não é material oficial dela.",
-      "tela": "larga",
-      "cores": {
-        "fundo": "#2a47c9",
-        "tinta": "#ffffff",
-        "acento": "#f5c518"
-      },
-      "fonte": {
-        "familia": "Barlow Condensed",
-        "google": "Barlow+Condensed:wght@800",
-        "peso": 800,
-        "caixa": "uppercase",
-        "escala": 1.08
-      }
-    },
-    {
-      "id": "fitopampa",
-      "ativo": true,
-      "lugar": "lista",
-      "nome": "FitoPampa",
-      "url": "https://atelie-gepeto.github.io/portfolio-fitopampa/",
-      "selo": "Proposta",
-      "area": "Ciência e meio ambiente",
-      "frase": "Proposta de identidade e peças para um projeto de pesquisa sobre plantas do Pampa como bioinsumo.",
-      "feito": [
-        "Identidade visual e templates.",
-        "Três Reels em vídeo.",
-        "Cartilha, peças e o mockup do site."
-      ],
-      "nota": "Proposta feita a partir do material público do projeto. Não é material oficial dele.",
-      "tela": "larga",
-      "cores": {
-        "fundo": "#f5f1e7",
-        "tinta": "#173c2c",
-        "acento": "#a33e20"
-      },
-      "fonte": {
-        "familia": "Fraunces",
-        "google": "Fraunces:wght@600;700",
-        "peso": 600,
-        "caixa": "none",
-        "escala": 1
-      },
-      "captura": "#site"
-    },
-    {
-      "id": "alianca",
-      "ativo": true,
-      "lugar": "lista",
-      "nome": "Aliança pela Alimentação",
-      "url": "https://atelie-gepeto.github.io/portfolio-alianca/",
-      "selo": "Proposta",
-      "area": "Saúde e alimentação",
-      "frase": "Proposta para uma Tenda da Publicidade de Alimentos: a ideia, as peças, as redes e o método.",
-      "feito": [
-        "Leitura do termo de referência, dos vídeos, do site e do Instagram, e comparação com as cinco tendas anteriores.",
-        "Pesquisa de métodos de educação e mobilização, com cada número conferido na fonte.",
-        "Identidade, painéis, cartas, guia e peças de redes."
-      ],
-      "nota": "Estudo de proposta. Não é material oficial da Aliança pela Alimentação Adequada e Saudável.",
-      "tela": "larga",
-      "cores": {
-        "fundo": "#fadc26",
-        "tinta": "#1d1d1d",
-        "acento": "#b5115f"
-      },
-      "fonte": {
-        "familia": "Anton",
-        "google": "Anton",
-        "peso": 400,
-        "caixa": "uppercase",
-        "escala": 1
-      }
-    },
-    {
-      "id": "bbe",
-      "ativo": true,
-      "lugar": "lista",
-      "nome": "Brazil Birding Experts",
-      "url": "https://atelie-gepeto.github.io/portfolio-bbe/",
-      "selo": "Proposta",
-      "area": "Turismo de natureza",
-      "frase": "Proposta de comunicação para turismo de observação de aves, em inglês e português, a partir do que a marca já publica.",
-      "feito": [
-        "Estudo da marca.",
-        "Newsletter, calendário, carrossel e artigo.",
-        "Um Reel de 54 segundos."
-      ],
-      "nota": "Proposta feita a partir do conteúdo público da organização. Não é material oficial dela.",
-      "tela": "larga",
-      "cores": {
-        "fundo": "#f5f2e5",
-        "tinta": "#1a3a4a",
-        "acento": "#006d74"
-      },
-      "fonte": {
-        "familia": "Lora",
-        "google": "Lora:wght@500",
-        "peso": 500,
-        "caixa": "none",
-        "escala": 1
-      }
-    },
-    {
       "id": "akatu",
       "ativo": true,
-      "lugar": "lista",
       "nome": "Instituto Akatu",
       "selo": "Estudo independente",
       "area": "Educação e consumo consciente"
@@ -444,7 +498,6 @@
     {
       "id": "chao",
       "ativo": true,
-      "lugar": "lista",
       "nome": "Instituto Chão",
       "selo": "Estudo independente",
       "area": "Agroecologia e alimentação"
