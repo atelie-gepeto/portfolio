@@ -33,7 +33,7 @@
         "escala": 0.95
       },
       "passeio": {
-        "gesto": "campos",
+        "gesto": "mata",
         "linhas": [
           "SOS Mata",
           "Atlântica"
@@ -90,7 +90,7 @@
         "escala": 1.12
       },
       "passeio": {
-        "gesto": "pagina",
+        "gesto": "formigas",
         "linhas": [
           "Tamanduá",
           "Contabilidade"
@@ -138,7 +138,7 @@
       },
       "passeio": {
         "curto": true,
-        "gesto": "cartazes",
+        "gesto": "roda",
         "linhas": [
           "Pedagogia",
           "para Liberdade"
@@ -182,7 +182,7 @@
         "escala": 1
       },
       "passeio": {
-        "gesto": "trilha",
+        "gesto": "ficha",
         "linhas": [
           "Bôa da",
           "Floresta"
@@ -244,7 +244,7 @@
       },
       "passeio": {
         "curto": true,
-        "gesto": "cartas",
+        "gesto": "desmonte",
         "linhas": [
           "Aliança pela",
           "Alimentação"
@@ -296,7 +296,7 @@
         "escala": 0.9
       },
       "passeio": {
-        "gesto": "placar",
+        "gesto": "cheia",
         "linhas": [
           "SOS",
           "Pantanal"
@@ -305,7 +305,7 @@
         "nota": "Feito só com fontes públicas, sem vínculo com a organização.",
         "numero": {
           "valor": "4",
-          "rotulo": "totais de brigadas no ar no mesmo dia. O mais recente é 29."
+          "rotulo": "totais diferentes de brigadas contra o fogo, no ar no mesmo dia. O mais recente é 29."
         },
         "resumo": "Leitura dos canais e comparação com outras organizações, numa página com plano de 90 dias. 7 cartões para a equipe e um vídeo."
       }

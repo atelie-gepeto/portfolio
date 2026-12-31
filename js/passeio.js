@@ -28,6 +28,9 @@
   new Set(todos.map(c => c.fonte && c.fonte.google).filter(Boolean)).forEach(f => { const l = novo('link'); l.rel = 'stylesheet'; l.href = `https://fonts.googleapis.com/css2?family=${f}&display=swap`; document.head.append(l); });
 
   /* ---------- montagem ---------- */
+  /* imagem da página que falha tenta de novo antes de o caso usar a reserva */
+  const denovo = new WeakMap();
+  document.addEventListener('error', e => { const im = e.target, n = denovo.get(im) || 0; if (im.tagName !== 'IMG' || n > 2) return; e.stopImmediatePropagation(); denovo.set(im, n + 1); setTimeout(() => { im.src = im.getAttribute('src'); }, 600 * 2 ** n); }, true);
   function quebra(nome) { const w = nome.split(' '); if (w.length < 2) return [nome]; let m = null, r; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(' '), b = w.slice(i).join(' '), t = Math.max(a.length, b.length); if (m === null || t < m) { m = t; r = [a, b]; } } return r; }
   const selo = c => `<p class="selo"><b>${esc(c.selo)}</b><span>${esc(c.area)}</span></p>`;
   const picture = (id, sufixo = '') => `<picture><source media="(max-width:800px)" srcset="img/telas/${id}-${sufixo ? sufixo + '-' : ''}celular.webp"><img src="img/telas/${id}-${sufixo || 'larga'}.webp" alt="" draggable="false"></picture>`;
@@ -56,6 +59,13 @@
     /* a passagem dupla é mais longa: o caso ganha essa rolagem, para o gesto terminar no mesmo ponto de antes */
     if (c.dupla) c.el.style.setProperty('--telas', c.telas += .3); c.ant = ant;
     c.jan = [...(!i && c.escuro ? [-1.23, -.82] : [-.52, .08]), -.06, .44]; if (!i && c.escuro) c.el.style.setProperty('--antes', RESPIRO);
+  });
+  /* ilustração usada como máscara não avisa quando falha: uma cópia testa e, se preciso, troca o endereço */
+  $$('.vaso i').forEach(d => {
+    const u = new URL(d.style.getPropertyValue('--traco').split('"')[1], new URL('css/', document.baseURI)).href, t = new Image(); let n = 0;
+    t.onerror = () => { if (n < 4) setTimeout(() => { t.src = u + '?t=' + n; }, 600 * 2 ** n++); };
+    t.onload = () => { if (n) d.style.setProperty('--traco', 'url("' + t.src + '")'); };
+    t.src = u;
   });
   const indice = $('#indice');
   $('.indice-nomes').innerHTML = todos.map(c => `<li><a href="#/${c.id}" style="${letra(c)}">${esc(c.nome)}</a></li>`).join('');
@@ -203,7 +213,7 @@
   function refazer() { medir(); if (calmo) { pintar(scrollY); marcar(scrollY); } else { ys = scrollY; pedir(); } }
   let larg = innerWidth, alt = innerHeight;
   addEventListener('resize', () => { if (innerWidth === larg && Math.abs(innerHeight - alt) < 120 && innerWidth <= 800) return; larg = innerWidth; alt = innerHeight; refazer(); });
-  RM.addEventListener('change', refazer);
+  RM.addEventListener('change', refazer); addEventListener('imagem', refazer);
 
   /* ---------- atalho e links diretos: #/id, como no endereço já publicado (e #id) ---------- */
   function achar(h) { const id = decodeURIComponent(h || '').replace(/^#\/?/, ''); return id && document.getElementById(id); }

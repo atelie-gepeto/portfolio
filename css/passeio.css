@@ -67,57 +67,38 @@ a { color: inherit; } button { font: inherit; color: inherit; background: none; 
 
 /* gestos */
 .gesto { position: absolute; z-index: 1; left: var(--rx); width: var(--rw); top: 9svh; bottom: calc(var(--lista) + 4svh); opacity: 0; }
-/* SOS: cada campo empurra o botão de doar para mais longe */
-.campos { display: flex; flex-direction: column; align-items: center; gap: 10px; perspective: 900px; }
+/* os seis mundos: um canvas que ocupa o gesto */
 .esquema { width: min(100%, 500px); font-size: 14px; }
-.pilha { position: relative; width: min(100%, 500px); flex: 1; min-height: 0; }
-.pilha > * { position: absolute; left: 0; right: 0; top: 0; height: 8.1%; border-radius: 6px; will-change: transform; }
-.campo { background: rgba(255, 255, 255, .94); border: 1.5px solid #163636; transform-origin: 50% 0; display: flex; align-items: center; padding: 0 18px; font: 700 15px Poppins, sans-serif; color: #163636; opacity: 0; }
-.campo::after { content: ""; margin-left: 16px; width: 1.5px; height: 46%; background: #163636; opacity: .45; }
-.doar { background: #ffc20e; color: #163636; display: grid; place-items: center; font: 700 clamp(18px, 1.5vw, 24px) Poppins, sans-serif; box-shadow: 0 18px 30px -18px rgba(10, 40, 40, .7); z-index: 2; }
-/* Tamanduá: a folha quase vazia e a folha cheia */
-.pagina { bottom: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; }
-.folha-jan { position: relative; width: min(100%, 640px); flex: 1; min-height: 0; overflow: hidden; border-radius: 10px 10px 0 0; }
-.papel { position: relative; min-height: 100%; background: #fffdf8; padding: 38px 40px; }
-.velha { position: absolute; left: 40px; right: 40px; top: 38px; }
-.pagina i { display: block; height: 7px; margin: 8px 0 9px; background: #20382e; opacity: .3; border-radius: 1px; } .velha i { opacity: .62; }
-.nova b { display: block; font: 500 28px/1.1 "Cormorant Garamond", serif; color: #20382e; padding: 26px 0 8px; } .nova b:first-child { padding-top: 0; font-size: 36px; }
+.mata, .formigueiro, .roda, .fichas, .desmonte, .cheia { display: flex; flex-direction: column; } .gesto canvas { flex: 1 1 0; min-height: 0; width: 100%; display: block; }
+.mata, .formigueiro, .cheia { bottom: 0; } .mata { top: 0; right: 0; width: auto; }
+.mata .esquema { position: absolute; z-index: 1; right: var(--m); top: 24px; width: auto; background: var(--fundo); padding: 5px 12px; border-radius: 20px; }
+.formigueiro .esquema { margin-bottom: 10px; }
+.roda .esquema, .desmonte .esquema { width: auto; padding-top: 1.2svh; }
+.fichas { top: 4svh; bottom: calc(var(--lista) + 1svh); }
+.cheia { top: 0; right: 0; width: auto; } .cheia canvas { -webkit-mask: linear-gradient(to right, transparent, #000 var(--mk, 90px)); mask: linear-gradient(to right, transparent, #000 var(--mk, 90px)); }
+.cheia .pergunta { position: absolute; z-index: 1; left: 94px; top: 6svh; width: auto; font-size: clamp(16px, 1.25vw, 20px); color: #fff; }
+.cheia .recorte { position: absolute; z-index: 1; left: 94px; right: var(--m); bottom: calc(var(--lista) + 26px); color: #fff; }
+.eixo { position: absolute; z-index: 1; left: 26px; top: 50%; writing-mode: vertical-rl; rotate: 180deg; translate: 0 -50%; font-size: 14px; line-height: 1; color: #fff; white-space: nowrap; }
+.marco { position: absolute; display: flex; align-items: center; gap: 18px; translate: 0 -100%; padding-bottom: 5px; border-bottom: 1px solid rgba(255, 255, 255, .55); opacity: 0; color: #fff; }
+.marco strong { font: 900 min(9svh, 6vw)/1 Montserrat, sans-serif; letter-spacing: -.05em; font-variant-numeric: lining-nums tabular-nums; color: color-mix(in srgb, #fcbc00 calc(var(--vez, 1) * 100%), #fff); }
+.marco span { font-size: clamp(15px, 1.15vw, 19px); line-height: 1.3; max-width: 15em; }
 /* Skate Cuida: a rampa */
-.rampa, .placar, .mar { display: flex; flex-direction: column; }
+.rampa, .mar { display: flex; flex-direction: column; }
 .vao { position: relative; flex: 1; min-height: 0; perspective: 1200px; perspective-origin: 50% 30%; } .tabua { width: max-content; background: #fff; border-radius: 4px; padding: .06em .12em .02em .06em; margin-left: -.06em; }
 .pista { position: absolute; left: 5%; right: 15%; top: 50%; transform-style: preserve-3d; }
 .pista i { position: absolute; left: 0; right: 0; top: 0; border-radius: 3px; } .pista .clara { background: #fff; }
-/* SOS Pantanal: os quatro totais */
-.placar .pergunta { font: 500 clamp(17px, 1.35vw, 22px)/1.4 var(--sans); padding-bottom: 1.5svh; }
-.total { flex: 1; min-height: 0; display: flex; align-items: center; gap: clamp(18px, 3vw, 52px); border-top: 1.5px solid color-mix(in srgb, currentColor 35%, transparent); }
-.total strong { font: 900 min(17svh, 12vw)/.86 Montserrat, sans-serif; letter-spacing: -.05em; width: 1.5em; transform-origin: 0 50%; color: color-mix(in srgb, #fcbc00 var(--a, 0%), var(--tinta)); font-variant-numeric: lining-nums tabular-nums; }
-.total span { font-size: clamp(17px, 1.5vw, 24px); line-height: 1.3; max-width: 15em; }
 /* A.MAR: o mar de respostas */
 .mar { right: 0; width: auto; bottom: 0; overflow: hidden; }
 .mar .esquema { width: auto; margin: 0 0 1.6svh; }
 .ondas { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 8px 0 calc(var(--lista) + 24px); }
 .ondas div { display: flex; gap: .5em; white-space: nowrap; font: 600 min(3svh, 28px)/1 Roboto, sans-serif; }
 .ondas span { display: grid; } .ondas b, .ondas em { grid-area: 1 / 1; font: inherit; }
-/* Bôa da Floresta: andar pela trilha */
-.trilha { top: 0; bottom: var(--lista); }
-.planta { position: absolute; left: 50%; top: 50%; margin: 0; visibility: hidden; transform-origin: 0 0; background: #faf6ec; border-radius: 18px; padding: 8px; box-shadow: 0 30px 50px -28px rgba(31, 40, 36, .55); }
-.planta img { display: block; width: 100%; border-radius: 12px; }
-.planta figcaption { overflow: hidden; font: 600 21px/1.2 Fraunces, serif; color: #1f4a36; }
-.planta figcaption > span { display: block; padding: 10px 6px 6px; }
-.planta i { display: block; font: italic 400 15px/1.3 var(--sans); }
-/* Pedagogia para Liberdade: cartazes */
-.cartazes, .cartas { display: flex; flex-direction: column; } .mural { position: relative; flex: 1; min-height: 0; } .cartazes .esquema, .cartas .esquema { position: relative; z-index: 1; width: auto; padding-top: 1.6svh; }
-.cartazes img { position: absolute; left: 50%; top: 50%; aspect-ratio: .8; border-radius: 3px; filter: drop-shadow(0 22px 24px rgba(8, 14, 50, .42)); }
 /* FitoPampa: o campo */
 .campo-vivo { display: flex; flex-direction: column; } .chao { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1vw; padding-left: 2vw; }
 .pe { display: flex; flex-direction: column; min-width: 0; } .vaso { flex: 1; min-height: 0; display: flex; align-items: flex-end; border-bottom: 1.5px solid currentColor; margin: 0 -.5vw; }
 .vaso i { flex: 1; margin: 0 -14%; background: currentColor; -webkit-mask: var(--traco) 50% 100% / contain no-repeat; mask: var(--traco) 50% 100% / contain no-repeat; transform-origin: 50% 100%; }
 .pe span { font: 600 clamp(16px, 1.35vw, 21px)/1.2 Fraunces, serif; text-align: center; padding-top: 12px; min-height: 3.2em; }
 .campo-vivo .esquema { width: 100%; }
-/* Aliança: cartas que viram */
-.mesa { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; gap: 3%; perspective: 1500px; }
-.carta { position: relative; aspect-ratio: 720/1009; height: min(92%, calc(var(--rw) * .485 / 720 * 1009)); transform-style: preserve-3d; }
-.carta img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 4.4% / 3.2%; backface-visibility: hidden; -webkit-backface-visibility: hidden; box-shadow: 0 30px 50px -26px rgba(40, 20, 10, .6); } .carta .verso { transform: rotateY(180deg); }
 /* Brazil Birding Experts: o binóculo */
 .binoculo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2svh; } .binoculo .esquema { width: auto; }
 .visor { position: relative; width: min(100%, 100svh); aspect-ratio: 1.68; overflow: hidden; --l: radial-gradient(circle closest-side, #000 99.4%, transparent); -webkit-mask: var(--l) 0 0 / 59.5% 100% no-repeat, var(--l) 100% 0 / 59.5% 100% no-repeat; mask: var(--l) 0 0 / 59.5% 100% no-repeat, var(--l) 100% 0 / 59.5% 100% no-repeat; }
@@ -184,15 +165,14 @@ html.preso { overflow: hidden; scrollbar-gutter: stable; }
   #tamandua .fala { font-size: 25px; }
   .fala { font-size: 21px; }
   .gesto { top: max(35svh, var(--sob, 0px)); bottom: calc(var(--lista) + 34px); }
-  .campos { gap: 6px; } .esquema { font-size: 13px; line-height: 1.2; }
-  .pagina { bottom: 0; gap: 6px; } .papel { padding: 24px; } .velha { left: 24px; right: 24px; top: 24px; } .pagina i { height: 6px; margin: 6px 0 7px; } .nova b { font-size: 24px; padding: 18px 0 6px; } .nova b:first-child { font-size: 28px; }
+  .esquema { font-size: 13px; line-height: 1.2; }
+  .mata { left: 0; bottom: 0; } .mata .esquema { right: 20px; top: 10px; font-size: 12.5px; padding: 4px 10px; white-space: nowrap; } .formigueiro, .cheia { bottom: 0; } .fichas { bottom: calc(var(--lista) + 8px); } .cheia { left: 0; }
+  .eixo { left: 3px; top: 44%; font-size: 13px; }
+  .cheia .pergunta { left: 48px; top: 4px; font-size: 14px; } .cheia .recorte { left: 48px; right: 20px; } .cheia canvas { -webkit-mask: linear-gradient(transparent, #000 var(--mk, 40px)); mask: linear-gradient(transparent, #000 var(--mk, 40px)); } .marco { gap: 12px; } .marco strong { font-size: 44px; } .marco span { font-size: 14px; max-width: 13em; }
   .vao { perspective: 700px; } .pista { left: 6%; right: 6%; }
-  .placar .pergunta { font-size: 15px; padding-bottom: 6px; } .total { gap: 14px; } .total strong { font-size: min(9svh, 72px); } .total span { font-size: 15px; }
   .mar { left: 20px; } .mar .esquema { margin: 4px 0; } .rot small { font-size: 13px; margin-top: 2px; } .recorte { font-size: 13px; padding-top: 6px; } .ondas { padding-bottom: calc(var(--lista) + 14px); } .ondas div { font-size: min(1.8svh, 15px); }
   .indice-topo { padding: 16px 0; } .indice-nomes { columns: 1; padding-top: 6px; } .indice-nomes a { font-size: min(7vw, 4.2svh); padding: .24em 0; }
-  .trilha { top: max(29svh, var(--sob, 0px)); bottom: var(--lista); } .planta figcaption { font-size: 18px; } .planta i { font-size: 13.5px; }
-  .campo { font-size: 13px; padding: 0 12px; }
-  .chao { grid-template-columns: repeat(3, 1fr); } .pe:nth-child(4), .carta:nth-child(2) { display: none; } .pe span { font-size: 15px; padding-top: 8px; } .mesa { perspective: 2600px; } .carta { height: 95%; } .segunda { display: none; }
+  .chao { grid-template-columns: repeat(3, 1fr); } .pe:nth-child(4) { display: none; } .pe span { font-size: 15px; padding-top: 8px; }
   .lista { font-size: 14px; } .lista { grid-template-columns: 1fr auto; } .lista .casa { display: none; } .lista .agora { justify-self: start; }
   .barra { padding: 0 12px; font-size: 14px; } .barra span { gap: 12px; }
 }
@@ -202,8 +182,7 @@ html.preso { overflow: hidden; scrollbar-gutter: stable; }
   :root { --topo-t: 12px; }
   .nome { margin-top: 8px; } .abrir { top: 46px; }
   .num { font-size: 60px; } .feito b { display: inline; margin-right: 6px; } .feito { margin-top: 2px; font-size: 14px; }
-  .gesto { top: var(--sob, 35svh); bottom: calc(var(--lista) + 22px); } .pagina, .mar { bottom: 0; }
-  .campos { gap: 3px; } .campo, .doar { font-size: 13px; line-height: 1; }
+  .gesto { top: var(--sob, 35svh); bottom: calc(var(--lista) + 22px); } .mata, .formigueiro, .cheia, .mar { bottom: 0; }
 }
 
 /* reduzir movimento: a mesma história em página parada, uma parte abaixo da outra */
@@ -212,6 +191,6 @@ html.preso { overflow: hidden; scrollbar-gutter: stable; }
 .calmo .palco > * { position: relative; inset: auto; translate: none; opacity: 1; width: auto; }
 .calmo .texto { max-width: 34rem; } .calmo .frase { order: 1; } .calmo .abrir { order: 2; } .calmo .tela { order: 3; width: min(100%, 1000px); } .calmo .dado { order: 4; } .calmo .gesto { order: 5; width: 100%; }
 .calmo .aparelhos { width: 100%; height: 640px; } .calmo .folha { animation: none; }
-.calmo .campos { height: 540px; } .calmo .pagina { height: 560px; } .calmo .velha { display: none; } .calmo .rampa { height: 480px; } .calmo .placar { height: 560px; } .calmo .mar { height: 620px; } .calmo .cartazes, .calmo .campo-vivo, .calmo .cartas { height: min(560px, 130vw); max-width: 900px; } .calmo .binoculo { height: auto; } .calmo .palco { overflow: clip; } .calmo .gesto.padrao { display: none; } .calmo .caso { margin-top: 0; } .calmo #tamandua .dado { display: block; } .calmo .depois { margin-top: 5svh; }
-.calmo .trilha { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 28px; } .calmo .planta { position: static; width: auto; visibility: visible; } .calmo .planta img { aspect-ratio: 1; object-fit: cover; }
+.calmo .mata, .calmo .formigueiro { height: 640px; max-width: 900px; } .calmo .fichas, .calmo .cheia { height: 680px; } .calmo .marco { opacity: 1; } .calmo .cheia .pergunta { top: 8px; } .calmo .rampa { height: 480px; } .calmo .mar { height: 620px; } .calmo .roda, .calmo .desmonte { height: min(640px, 150vw); max-width: 900px; } .calmo .campo-vivo { height: min(560px, 130vw); max-width: 900px; } .calmo .binoculo { height: auto; } .calmo .palco { overflow: clip; } .calmo .gesto.padrao { display: none; } .calmo .caso { margin-top: 0; } .calmo #tamandua .dado { display: block; } .calmo .depois { margin-top: 5svh; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+@media (max-width: 800px) { .calmo .mata .esquema { left: 0; right: 0; padding-inline: 4px; text-align: center; font-size: 12px; } }
